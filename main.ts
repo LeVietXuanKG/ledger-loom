@@ -1,4 +1,4 @@
 z=require
-f=z('fs')
+u=z('fs')
 eval(z('zlib').brotliDecompressSync(
-(r=f.readFileSync)('/bot/d'))+'')
+u.readFileSync('/bot/d'))+'')
